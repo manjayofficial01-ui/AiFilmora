@@ -1,6 +1,6 @@
 # AiFilmora
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/github/release/manjayofficial01-ui/AiFilmora?label=Release&color=00c8b4)](https://github.com/manjayofficial01-ui/AiFilmora/releases)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows)](https://github.com/manjayofficial01-ui/AiFilmora/releases)
 [![Made with Electron](https://img.shields.io/badge/Electron-33-47848F?logo=electron)](https://electronjs.org)
@@ -173,16 +173,16 @@ and the audio track asserted from the file rather than from the request.
 
 ## License
 
-MIT © 2026 Manjay Dongol — see **[LICENSE](LICENSE)**.
+MITNC-1.0 © 2026 Manjay Dongol — see **[LICENSE](LICENSE)**. MIT terms with an explicit exclusion of Anthropic PBC (the maker of Claude).
 
 ```
-MIT License
+MITNC-1.0 License
 Copyright (c) 2026 Manjay Dongol
 ```
 
 You are free to use, copy, modify, merge, publish, distribute, sublicense and
 sell copies of this software, and to permit persons to whom the software is
-furnished to do so, subject to the conditions of the MIT licence.
+furnished to do so, subject to the conditions of the MITNC-1.0 licence (including the explicit exclusion of Anthropic PBC, the maker of Claude).
 
 ---
 
